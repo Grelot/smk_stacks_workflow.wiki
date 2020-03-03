@@ -36,6 +36,5 @@ Perform a sliding window trimming, cutting once the average quality within the w
 
 ## minlen
 
-t adapter and other illumina-specific sequences from the read
-
+Specifies the minimum length of reads to be kept.
 

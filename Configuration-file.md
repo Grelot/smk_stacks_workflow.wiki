@@ -7,7 +7,7 @@ Absolute Path of the docker container `.sif` file built with singularity ([see R
 
 # Trimmomatic
 
-This section refers to the list of required parameters of the command `trimmomatic`
+This section refers to the list of required parameters for the command `trimmomatic`
 
 ## type
 A string value **PE** (illumina paired-end) or **SE** (illumina single-end) to describe the type of `.fastq` raw sequencing data provided as input.

@@ -16,7 +16,7 @@ A string value **PE** (illumina paired-end) or **SE** (illumina single-end) to d
 The number of cores used by the `trimmomatic` command.
 
 ## illuminaclip
-A list **fastaWithAdaptersEtc**, **seed mismatches**, **palindrome clip threshold**, **simple clip threshold**
+A list **fastaWithAdaptersEtc**, **seedMismatches**, **palindromeClipThreshold**, **simpleClipThreshold**
 
 * **fastaWithAdaptersEtc:** specifies the path to a fasta file containing all the adapters, PCR sequences you want to trimm.
 * **seedMismatches:** specifies the maximum mismatch count which will still allow a full match to be performed.
@@ -32,7 +32,7 @@ Specifies the minimum quality phred scrore required to keep a base. Remove low q
 Specifies the minimum quality phred score required to keep a base. Remove low quality bases from the end. As long as a base has a value below this threshold the base is removed and the next base (which as trimmomatic is starting from the 3‟ prime end would be base preceding the just removed base) will be investigated.
 
 ## slidingwindow
-A list of two numbers **windowSize:**, **requiredQuality:**: 
+A list of two numbers **windowSize**, **requiredQuality**: 
 
 * **windowSize:** specifies the number of bases to average across
 * **requiredQuality:** specifies the average quality required

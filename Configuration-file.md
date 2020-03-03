@@ -16,8 +16,14 @@ A string value **PE** (illumina paired-end) or **SE** (illumina single-end) to d
 The number of cores used by the `trimmomatic` command.
 
 ## illuminaclip
-A list of a [ path of fasta files with sequences of adapters, 
-Cut adapter and other illumina-specific sequences from the read.
+A list **fastaWithAdaptersEtc**, **seed mismatches**, **palindrome clip threshold**, **simple clip threshold**
+
+* **fastaWithAdaptersEtc:** specifies the path to a fasta file containing all the adapters, PCR sequences you want to trimm.
+* **seedMismatches:** specifies the maximum mismatch count which will still allow a full match to be performed.
+* **palindromeClipThreshold:** specifies how accurate the match between the two 'adapter ligated' reads must be for **PE** palindrome read alignment.
+* **simpleClipThreshold:** specifies how accurate the match between any adapter etc. sequence must be against a read.
+
+
 
 ## leading
 Specifies the minimum quality phred scrore required to keep a base. Remove low quality bases from the beginning. As long as a base has a value below this threshold the base is removed and the next base will be investigated.
